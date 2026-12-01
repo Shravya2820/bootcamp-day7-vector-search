@@ -1,0 +1,12 @@
+[
+  {"query": "What is the phone number to call an ambulance right now?", "expected_id": 18},
+  {"query": "Do I need to skip breakfast before getting my cholesterol checked?", "expected_id": 13},
+  {"query": "Can I pay using Google Pay or a credit card?", "expected_id": 6},
+  {"query": "What time can family come see someone admitted in the ICU?", "expected_id": 26},
+  {"query": "Where do I park my bike or car when visiting?", "expected_id": 37},
+  {"query": "Is the medicine shop open at midnight?", "expected_id": 15},
+  {"query": "How much do I pay to see a regular general doctor?", "expected_id": 7},
+  {"query": "Can someone come to my house in the morning to draw blood?", "expected_id": 12},
+  {"query": "How do I add my parents and kids to my app login?", "expected_id": 44},
+  {"query": "I have a titanium rod in my leg—can I get an MRI?", "expected_id": 32}
+]
